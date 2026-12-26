@@ -37,8 +37,9 @@ jobs:
       - name: Select the toolchain
         run: |
           mcpp self config --mirror GLOBAL
-          mcpp toolchain install '${{ matrix.toolchain }}'
-          mcpp toolchain default '${{ matrix.toolchain }}'
+          spec='${{ matrix.toolchain }}'
+          mcpp toolchain install "${spec%@*}" "${spec#*@}"
+          mcpp toolchain default "$spec"
       - run: mcpp test
       - name: The vectors are what tools/vectors.py writes
         if: matrix.os == 'ubuntu-24.04' && startsWith(matrix.toolchain, 'gcc')
