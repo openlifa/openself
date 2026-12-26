@@ -1,0 +1,22 @@
+# openself: who says something, and how that is proved. The specification is SPEC.md; this package has its words and
+# bounds as a C++ module, and what holds an implementation to it. Standard library only.
+[package]
+namespace   = "openlifa"
+name        = "openself"
+version     = "0.2.0"
+description = "openself: names, signed statements and the self of an agent: the specification and its C++ modules"
+license     = "Apache-2.0"
+authors     = ["OpenLifa", "Sunrisepeak"]
+repo        = "https://github.com/openlifa/openself"
+
+[targets.openself]
+kind = "lib"
+
+[lib]
+path = "src/sdk.cppm"
+
+[build]
+sources = ["src/*.cppm"]
+
+[dev-dependencies]
+mcpplibs.mtest = "0.11.6"
