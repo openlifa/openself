@@ -25,7 +25,7 @@ The name in `from` is the SHA-256 of the author's first statement, which holds i
 |---|---|
 | [SPEC.md](SPEC.md) | the specification (normative): subjects, statements, the card, splits, the self |
 | [vectors.jsonl](vectors.jsonl) | what is given and what is to come of it, for an implementation in any language |
-| [src/](src/) | the words and bounds as a C++ module, `openself`, and the check of an implementation, `openself.conformance` |
+| [src/](src/) | the words and bounds as a C++ module, `openself` (`openlifa.openself = "0.2.0"`), and the check of an implementation, `openself.conformance` |
 | [tools/vectors.py](tools/vectors.py) | writes the vectors, by an Ed25519 of its own |
 
 An implementation: [oself](https://github.com/luban-os/oself).
